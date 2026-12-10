@@ -1,0 +1,110 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#fafaf7">
+    <meta name="description" content="Alan studies the philosophy of artificial intelligence at Peking University. His undergraduate thesis traced the frame problem from symbolic AI to connectionist models.">
+    <title>Alan — Philosophy &amp; AI Product</title>
+    <link rel="icon" href="data:,">
+    <link rel="stylesheet" href="./styles.css">
+  </head>
+  <body id="top">
+    <a class="skip" href="#main">Skip to content</a>
+    <header class="masthead wrap">
+      <a class="wordmark" href="#top" aria-label="Alan, back to top">Alan<span>.</span></a>
+      <nav aria-label="Main navigation">
+        <a href="#background">Background</a>
+        <a href="#projects">Projects</a>
+        <a href="#basketball">Basketball</a>
+        <a href="#contact">Contact</a>
+      </nav>
+    </header>
+    <main id="main" class="wrap">
+      <section class="introduction" aria-labelledby="intro-title">
+        <div class="intro-copy">
+          <p class="location">Beijing, China</p>
+          <h1 id="intro-title">Hi, I’m <em>Alan.</em></h1>
+          <p class="lead">I’m a master’s student in the philosophy of science and technology at <strong>Peking University</strong>, where I focus on the philosophy of AI.</p>
+          <p class="focus">I’m exploring AI product management. I’m curious about the moment after someone tries an AI tool for the first time. What makes it worth coming back to? My current project, BeanWise, works on that question with independent coffee shop owners.</p>
+        </div>
+        <figure>
+          <img src="./court.jpg" width="1000" height="1422" alt="A basketball hoop above an empty outdoor court, with long shadows across the asphalt." fetchpriority="high">
+        </figure>
+      </section>
+      <section id="background" class="section-row" aria-labelledby="background-title">
+        <h2 id="background-title">Background</h2>
+        <dl class="entries">
+          <div class="entry">
+            <dt>Undergraduate thesis · The frame problem</dt>
+            <dd>
+              <p>Move a box with a ball inside it. The ball changes position and keeps its color. How can an AI system reason about what changes after an action and what stays the same?</p>
+              <p>My thesis traced this question from symbolic AI to connectionist models. I argued that learning from data reduces the need for explicit rules. What remains open is how a system can reliably tell which facts matter in an unfamiliar situation.</p>
+            </dd>
+          </div>
+          <div class="entry">
+            <dt>HR &amp; marketing</dt>
+            <dd>I’m from Zhejiang, where I held two internships at state-owned enterprises. One was in human resources and the other in marketing.</dd>
+          </div>
+        </dl>
+      </section>
+      <section id="projects" class="section-row" aria-labelledby="projects-title">
+        <h2 id="projects-title">Projects</h2>
+        <article class="entry" aria-labelledby="beanwise-title">
+          <h3 id="beanwise-title">BeanWise</h3>
+          <p>BeanWise is a product I’m designing for independent coffee shop owners. They already have the numbers — sales records, receipts, a notebook of what happened — but when sales drop, they can’t tell what to look at first. The first phase was thirteen research reports and a positioning decision.</p>
+          <p>That positioning is still an assumption. I haven’t interviewed an owner yet, and there is no prototype. What I have settled is where AI belongs: the model should understand a half-formed question and ask what it needs, while the arithmetic stays with the tools it calls.</p>
+          <section class="copilot-example" aria-labelledby="sample-question">
+            <p class="sample-label">Owner question · Illustrative example</p>
+            <h4 id="sample-question">“Sales are down this month. What should I check first?”</h4>
+            <dl class="sample-sources">
+              <div><dt>What the owner has</dt><dd>Daily sales, receipts, and a note that weekday afternoons have been quiet.</dd></div>
+              <div><dt>What the owner can’t tell</dt><dd>Whether the drop came from fewer orders, a smaller average ticket, or one slow time slot.</dd></div>
+            </dl>
+            <details class="sample-result">
+              <summary>See how BeanWise would answer</summary>
+              <p>It would not start with a price cut. First it would ask whether the drop came from fewer orders or a smaller average ticket, because those point to different problems. Only then would it look at time slots and items, where the owner’s note about quiet afternoons already points.</p>
+              <p><strong>What stays with tools</strong><br>Every figure in that answer comes from a calculation the model calls, not from the model guessing. Where the data is thin, it says so instead of filling the gap.</p>
+            </details>
+          </section>
+          <p class="showcase-link"><a href="https://github.com/philwang12138-ship-it/beanwise">Read the research notes on GitHub</a></p>
+        </article>
+        <article class="entry" aria-labelledby="career-copilot-title">
+          <h3 id="career-copilot-title">Career Copilot</h3>
+          <p>I built Career Copilot for my own internship search. It brings saved job descriptions, notes on my experience, and questions from past interviews into one private workspace.</p>
+          <p>When I ask ChatGPT about a role, it can look up what I’ve actually done. I review any suggested changes before they become part of my record.</p>
+          <section class="copilot-example" aria-labelledby="sample-prompt">
+            <p class="sample-label">Role fit · Fictional example</p>
+            <h4 id="sample-prompt">“What can I say about user research in this interview?”</h4>
+            <dl class="sample-sources">
+              <div><dt>Job requirement</dt><dd>Interview users and use what you learn to improve onboarding.</dd></div>
+              <div><dt>Experience note</dt><dd>I watched three classmates try a sign-up form. Two stopped at the same field.</dd></div>
+            </dl>
+            <details class="sample-result">
+              <summary>See Copilot’s assessment</summary>
+              <p>You have a concrete usability observation to discuss. The note leaves two questions open. Did you ask why they stopped? Did you change the form and test it again?</p>
+              <p><strong>Try this in the interview</strong><br>“I saw two people pause at the same field. My next step would be to ask what they expected to enter there.”</p>
+            </details>
+          </section>
+          <p class="showcase-link"><a href="https://github.com/philwang12138-ship-it/career-copilot-skill">See the project on GitHub</a></p>
+        </article>
+      </section>
+      <section id="basketball" class="section-row" aria-labelledby="basketball-title">
+        <h2 id="basketball-title">Basketball</h2>
+        <div class="entry">
+          <h3>On the court</h3>
+          <p>I captain my department’s men’s basketball team and serve as its manager and coach. Off the court, I make time for four strength-training sessions a week.</p>
+        </div>
+      </section>
+      <section id="contact" class="section-row" aria-labelledby="contact-title">
+        <h2 id="contact-title">Contact</h2>
+        <div class="entry">
+          <p><a class="email-link" href="mailto:philwang12138@gmail.com">philwang12138@gmail.com</a></p>
+        </div>
+      </section>
+    </main>
+    <footer class="foot wrap">
+      <a href="#top">Back to top</a>
+    </footer>
+  </body>
+</html>
