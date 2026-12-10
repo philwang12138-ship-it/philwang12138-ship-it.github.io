@@ -50,44 +50,46 @@
       </section>
       <section id="projects" class="section-row" aria-labelledby="projects-title">
         <h2 id="projects-title">Projects</h2>
-        <article class="entry" aria-labelledby="beanwise-title">
-          <h3 id="beanwise-title">BeanWise</h3>
-          <p>BeanWise is a product I’m designing for independent coffee shop owners. They already have the numbers — sales records, receipts, a notebook of what happened — but when sales drop, they can’t tell what to look at first. The first phase was thirteen research reports and a positioning decision.</p>
-          <p>That positioning is still an assumption. I haven’t interviewed an owner yet, and there is no prototype. What I have settled is where AI belongs: the model should understand a half-formed question and ask what it needs, while the arithmetic stays with the tools it calls.</p>
-          <section class="copilot-example" aria-labelledby="sample-question">
-            <p class="sample-label">Owner question · Illustrative example</p>
-            <h4 id="sample-question">“Sales are down this month. What should I check first?”</h4>
-            <dl class="sample-sources">
-              <div><dt>What the owner has</dt><dd>Daily sales, receipts, and a note that weekday afternoons have been quiet.</dd></div>
-              <div><dt>What the owner can’t tell</dt><dd>Whether the drop came from fewer orders, a smaller average ticket, or one slow time slot.</dd></div>
-            </dl>
-            <details class="sample-result">
-              <summary>See how BeanWise would answer</summary>
-              <p>It would not start with a price cut. First it would ask whether the drop came from fewer orders or a smaller average ticket, because those point to different problems. Only then would it look at time slots and items, where the owner’s note about quiet afternoons already points.</p>
-              <p><strong>What stays with tools</strong><br>Every figure in that answer comes from a calculation the model calls, not from the model guessing. Where the data is thin, it says so instead of filling the gap.</p>
-            </details>
-          </section>
-          <p class="showcase-link"><a href="https://github.com/philwang12138-ship-it/beanwise">Read the research notes on GitHub</a></p>
-        </article>
-        <article class="entry" aria-labelledby="career-copilot-title">
-          <h3 id="career-copilot-title">Career Copilot</h3>
-          <p>I built Career Copilot for my own internship search. It brings saved job descriptions, notes on my experience, and questions from past interviews into one private workspace.</p>
-          <p>When I ask ChatGPT about a role, it can look up what I’ve actually done. I review any suggested changes before they become part of my record.</p>
-          <section class="copilot-example" aria-labelledby="sample-prompt">
-            <p class="sample-label">Role fit · Fictional example</p>
-            <h4 id="sample-prompt">“What can I say about user research in this interview?”</h4>
-            <dl class="sample-sources">
-              <div><dt>Job requirement</dt><dd>Interview users and use what you learn to improve onboarding.</dd></div>
-              <div><dt>Experience note</dt><dd>I watched three classmates try a sign-up form. Two stopped at the same field.</dd></div>
-            </dl>
-            <details class="sample-result">
-              <summary>See Copilot’s assessment</summary>
-              <p>You have a concrete usability observation to discuss. The note leaves two questions open. Did you ask why they stopped? Did you change the form and test it again?</p>
-              <p><strong>Try this in the interview</strong><br>“I saw two people pause at the same field. My next step would be to ask what they expected to enter there.”</p>
-            </details>
-          </section>
-          <p class="showcase-link"><a href="https://github.com/philwang12138-ship-it/career-copilot-skill">See the project on GitHub</a></p>
-        </article>
+        <div class="entries">
+          <article class="entry" aria-labelledby="beanwise-title">
+            <h3 id="beanwise-title">BeanWise</h3>
+            <p>BeanWise is a product I’m designing for independent coffee shop owners. They already have the numbers — sales records, receipts, a notebook of what happened — but when sales drop, they can’t tell what to look at first. The first phase was thirteen research reports and a positioning decision.</p>
+            <p>That positioning is still an assumption. I haven’t interviewed an owner yet, and there is no prototype. What I have settled is where AI belongs: the model should understand a half-formed question and ask what it needs, while the arithmetic stays with the tools it calls.</p>
+            <section class="copilot-example" aria-labelledby="sample-question">
+              <p class="sample-label">Owner question · Illustrative example</p>
+              <h4 id="sample-question">“Sales are down this month. What should I check first?”</h4>
+              <dl class="sample-sources">
+                <div><dt>What the owner has</dt><dd>Daily sales, receipts, and a note that weekday afternoons have been quiet.</dd></div>
+                <div><dt>What the owner can’t tell</dt><dd>Whether the drop came from fewer orders, a smaller average ticket, or one slow time slot.</dd></div>
+              </dl>
+              <details class="sample-result">
+                <summary>See how BeanWise would answer</summary>
+                <p>It would not start with a price cut. First it would ask whether the drop came from fewer orders or a smaller average ticket, because those point to different problems. Only then would it look at time slots and items, where the owner’s note about quiet afternoons already points.</p>
+                <p><strong>What stays with tools</strong><br>Every figure in that answer comes from a calculation the model calls, not from the model guessing. Where the data is thin, it says so instead of filling the gap.</p>
+              </details>
+            </section>
+            <p class="showcase-link"><a href="https://github.com/philwang12138-ship-it/beanwise">Read the research notes on GitHub</a></p>
+          </article>
+          <article class="entry" aria-labelledby="career-copilot-title">
+            <h3 id="career-copilot-title">Career Copilot</h3>
+            <p>I built Career Copilot for my own internship search. It brings saved job descriptions, notes on my experience, and questions from past interviews into one private workspace.</p>
+            <p>When I ask ChatGPT about a role, it can look up what I’ve actually done. I review any suggested changes before they become part of my record.</p>
+            <section class="copilot-example" aria-labelledby="sample-prompt">
+              <p class="sample-label">Role fit · Fictional example</p>
+              <h4 id="sample-prompt">“What can I say about user research in this interview?”</h4>
+              <dl class="sample-sources">
+                <div><dt>Job requirement</dt><dd>Interview users and use what you learn to improve onboarding.</dd></div>
+                <div><dt>Experience note</dt><dd>I watched three classmates try a sign-up form. Two stopped at the same field.</dd></div>
+              </dl>
+              <details class="sample-result">
+                <summary>See Copilot’s assessment</summary>
+                <p>You have a concrete usability observation to discuss. The note leaves two questions open. Did you ask why they stopped? Did you change the form and test it again?</p>
+                <p><strong>Try this in the interview</strong><br>“I saw two people pause at the same field. My next step would be to ask what they expected to enter there.”</p>
+              </details>
+            </section>
+            <p class="showcase-link"><a href="https://github.com/philwang12138-ship-it/career-copilot-skill">See the project on GitHub</a></p>
+          </article>
+        </div>
       </section>
       <section id="basketball" class="section-row" aria-labelledby="basketball-title">
         <h2 id="basketball-title">Basketball</h2>
